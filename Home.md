@@ -1,0 +1,1 @@
+Welcome to the Newsloop wiki! This is a inside look of the script and get my train of thought.
